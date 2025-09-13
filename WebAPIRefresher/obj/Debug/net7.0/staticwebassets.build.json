@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "8g6QHdJ9CuFIQLdWD+QNEuoTGuPtezKcr2j91OyT+ZI=",
+  "Source": "WebAPIRefresher",
+  "BasePath": "_content/WebAPIRefresher",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
